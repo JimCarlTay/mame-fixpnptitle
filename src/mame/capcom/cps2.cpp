@@ -620,7 +620,7 @@ Stephh's inputs notes (based on some tests on the "parent" set) :
 ***************************************************************************/
 
 #include "emu.h"
-
+#define QSOUND_LLE
 #include "cps1.h"
 #include "cps2comm.h"
 #include "cps2crypt.h"

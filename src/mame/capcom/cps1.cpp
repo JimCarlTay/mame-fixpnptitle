@@ -242,6 +242,7 @@ Stephh's log (2006.09.20) :
 ***************************************************************************/
 
 #include "emu.h"
+#define QSOUND_LLE
 #include "cps1.h"
 
 #include "cpu/z80/z80.h"
